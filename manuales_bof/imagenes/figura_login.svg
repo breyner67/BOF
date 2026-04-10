@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <rect width="1400" height="900" fill="#f3f5f8"/>
+  <rect x="60" y="40" width="1280" height="820" rx="28" fill="#ffffff" stroke="#d8dfec" stroke-width="2"/>
+  <text x="130" y="120" font-family="Georgia, serif" font-size="64" fill="#111827">BOF</text>
+  <text x="120" y="255" font-family="Segoe UI, Arial" font-size="54" fill="#13233b">¡Bienvenido de nuevo!</text>
+  <text x="120" y="295" font-family="Segoe UI, Arial" font-size="24" fill="#6b7280">Ingreso a la plataforma de firma digital.</text>
+  <rect x="120" y="340" width="620" height="280" rx="24" fill="#ffffff" stroke="#d8dfec" stroke-width="2"/>
+  <text x="160" y="400" font-family="Segoe UI, Arial" font-size="22" fill="#13233b">Correo</text>
+  <rect x="160" y="425" width="540" height="54" rx="27" fill="#ffffff" stroke="#d8dfec" stroke-width="2"/>
+  <text x="160" y="535" font-family="Segoe UI, Arial" font-size="22" fill="#13233b">Contraseña</text>
+  <rect x="160" y="560" width="540" height="54" rx="27" fill="#ffffff" stroke="#d8dfec" stroke-width="2"/>
+  <text x="160" y="650" font-family="Segoe UI, Arial" font-size="20" fill="#0f3978">¿Olvidaste la contraseña?</text>
+  <rect x="120" y="660" width="430" height="70" rx="35" fill="#0f3978"/>
+  <text x="265" y="705" font-family="Segoe UI, Arial" font-size="30" fill="#ffffff">Iniciar sesión</text>
+  <rect x="850" y="170" width="380" height="500" rx="36" fill="#eef8ff"/>
+  <rect x="930" y="260" width="120" height="100" rx="12" fill="#1cc4d7" stroke="#5b5d7a" stroke-width="8"/>
+  <rect x="1080" y="270" width="90" height="85" rx="8" fill="#1cc4d7" stroke="#5b5d7a" stroke-width="8"/>
+  <rect x="910" y="410" width="140" height="100" rx="10" fill="#dfe8f7" stroke="#727694" stroke-width="8"/>
+  <rect x="1070" y="410" width="140" height="100" rx="10" fill="#dfe8f7" stroke="#727694" stroke-width="8"/>
+  <circle cx="1060" cy="455" r="52" fill="#4f4f6e"/>
+  <text x="100" y="815" font-family="Segoe UI, Arial" font-size="20" fill="#6b7280">Figura 3. Pantalla referencial de autenticación del prototipo BOF.</text>
+</svg>

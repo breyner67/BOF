@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <rect width="1400" height="900" fill="#f5f7fb"/>
+  <text x="80" y="90" font-family="Georgia, serif" font-size="56" fill="#111827">BOF</text>
+  <text x="80" y="145" font-family="Segoe UI, Arial" font-size="28" fill="#0f3978">Modelo lógico de base de datos</text>
+  <g font-family="Segoe UI, Arial">
+    <rect x="70" y="220" width="260" height="170" rx="22" fill="#ffffff" stroke="#0f3978" stroke-width="3"/>
+    <text x="115" y="265" font-size="24" fill="#0f3978">_User</text>
+    <text x="100" y="308" font-size="18" fill="#5c6b82">• username</text>
+    <text x="100" y="338" font-size="18" fill="#5c6b82">• email</text>
+    <text x="100" y="368" font-size="18" fill="#5c6b82">• password hash</text>
+    <rect x="420" y="220" width="300" height="210" rx="22" fill="#ffffff" stroke="#0f3978" stroke-width="3"/>
+    <text x="465" y="265" font-size="24" fill="#0f3978">contracts_Users</text>
+    <text x="450" y="308" font-size="18" fill="#5c6b82">• UserId</text>
+    <text x="450" y="338" font-size="18" fill="#5c6b82">• UserRole</text>
+    <text x="450" y="368" font-size="18" fill="#5c6b82">• Name / Email</text>
+    <text x="450" y="398" font-size="18" fill="#5c6b82">• TenantId</text>
+    <rect x="810" y="220" width="300" height="180" rx="22" fill="#ffffff" stroke="#0f3978" stroke-width="3"/>
+    <text x="865" y="265" font-size="24" fill="#0f3978">partners_Tenant</text>
+    <text x="845" y="308" font-size="18" fill="#5c6b82">• TenantName</text>
+    <text x="845" y="338" font-size="18" fill="#5c6b82">• EmailAddress</text>
+    <text x="845" y="368" font-size="18" fill="#5c6b82">• RequestBody / Subject</text>
+    <rect x="150" y="540" width="320" height="210" rx="22" fill="#ffffff" stroke="#0f3978" stroke-width="3"/>
+    <text x="205" y="585" font-size="24" fill="#0f3978">contracts_Document</text>
+    <text x="185" y="628" font-size="18" fill="#5c6b82">• Name / URL / SignedUrl</text>
+    <text x="185" y="658" font-size="18" fill="#5c6b82">• Placeholders</text>
+    <text x="185" y="688" font-size="18" fill="#5c6b82">• Signers</text>
+    <text x="185" y="718" font-size="18" fill="#5c6b82">• ExtUserPtr</text>
+    <rect x="560" y="540" width="300" height="190" rx="22" fill="#ffffff" stroke="#0f3978" stroke-width="3"/>
+    <text x="605" y="585" font-family="Segoe UI, Arial" font-size="24" fill="#0f3978">contracts_Contactbook</text>
+    <text x="590" y="628" font-size="18" fill="#5c6b82">• Name / Email / Phone</text>
+    <text x="590" y="658" font-size="18" fill="#5c6b82">• UserId</text>
+    <text x="590" y="688" font-size="18" fill="#5c6b82">• TenantId</text>
+    <rect x="950" y="540" width="280" height="180" rx="22" fill="#ffffff" stroke="#0f3978" stroke-width="3"/>
+    <text x="1000" y="585" font-size="24" fill="#0f3978">contracts_Template</text>
+    <text x="980" y="628" font-size="18" fill="#5c6b82">• Name / URL</text>
+    <text x="980" y="658" font-size="18" fill="#5c6b82">• Placeholders</text>
+    <text x="980" y="688" font-size="18" fill="#5c6b82">• ExtUserPtr / TenantId</text>
+  </g>
+  <line x1="330" y1="305" x2="420" y2="305" stroke="#0f3978" stroke-width="4"/>
+  <line x1="720" y1="305" x2="810" y2="305" stroke="#0f3978" stroke-width="4"/>
+  <line x1="570" y1="430" x2="570" y2="510" stroke="#0f3978" stroke-width="4"/>
+  <line x1="310" y1="540" x2="560" y2="635" stroke="#0f3978" stroke-width="3"/>
+  <line x1="470" y1="635" x2="950" y2="635" stroke="#0f3978" stroke-width="3"/>
+  <text x="80" y="820" font-family="Segoe UI, Arial" font-size="20" fill="#6b7280">Figura 5. Colecciones principales de MongoDB/Parse observadas en BOF.server.</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <rect width="1400" height="900" fill="#f3f5f8"/>
+  <rect x="0" y="0" width="1400" height="80" fill="#ffffff" stroke="#d8dfec"/>
+  <text x="32" y="50" font-family="Georgia, serif" font-size="48" fill="#111827">BOF</text>
+  <rect x="0" y="80" width="300" height="820" fill="#ffffff" stroke="#d8dfec"/>
+  <rect x="12" y="620" width="276" height="72" rx="28" fill="#d8d8d8"/>
+  <text x="70" y="665" font-family="Segoe UI, Arial" font-size="24" fill="#13233b">Ajustes</text>
+  <rect x="330" y="110" width="1020" height="700" rx="22" fill="#ffffff" stroke="#d8dfec"/>
+  <text x="375" y="165" font-family="Segoe UI, Arial" font-size="34" fill="#13233b">Ajustes del Administrador</text>
+  <rect x="380" y="220" width="280" height="140" rx="20" fill="#ffffff" stroke="#d8dfec"/>
+  <text x="425" y="275" font-family="Segoe UI, Arial" font-size="24" fill="#13233b">Mi firma</text>
+  <text x="425" y="315" font-family="Segoe UI, Arial" font-size="18" fill="#6b7280">Configuración de firma e iniciales</text>
+  <rect x="705" y="220" width="280" height="140" rx="20" fill="#ffffff" stroke="#d8dfec"/>
+  <text x="745" y="275" font-family="Segoe UI, Arial" font-size="24" fill="#13233b">Preferencias</text>
+  <text x="745" y="315" font-family="Segoe UI, Arial" font-size="18" fill="#6b7280">Opciones del flujo y presentación</text>
+  <rect x="1030" y="220" width="280" height="140" rx="20" fill="#ffffff" stroke="#d8dfec"/>
+  <text x="1075" y="275" font-family="Segoe UI, Arial" font-size="24" fill="#13233b">Perfil</text>
+  <text x="1075" y="315" font-family="Segoe UI, Arial" font-size="18" fill="#6b7280">Consulta de datos del Administrador</text>
+  <rect x="380" y="420" width="930" height="280" rx="20" fill="#f8fbff" stroke="#d5e4fb"/>
+  <text x="425" y="470" font-family="Segoe UI, Arial" font-size="24" fill="#13233b">Alcance del rol único</text>
+  <text x="425" y="520" font-family="Segoe UI, Arial" font-size="22" fill="#475569">• Gestión de documentos y plantillas</text>
+  <text x="425" y="560" font-family="Segoe UI, Arial" font-size="22" fill="#475569">• Configuración de firma y sello</text>
+  <text x="425" y="600" font-family="Segoe UI, Arial" font-size="22" fill="#475569">• Revisión del estado de los procesos</text>
+  <text x="425" y="640" font-family="Segoe UI, Arial" font-size="22" fill="#475569">• Administración operativa del prototipo</text>
+  <text x="340" y="855" font-family="Segoe UI, Arial" font-size="20" fill="#6b7280">Figura 9. Sección de ajustes y capacidades disponibles para el rol Administrador.</text>
+</svg>

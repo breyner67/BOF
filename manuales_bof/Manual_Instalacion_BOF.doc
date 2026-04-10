@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Manual de Instalación BOF</title>
+  <style>
+    body { font-family: "Segoe UI", Arial, sans-serif; margin: 48px; color: #1f2937; line-height: 1.6; text-align: justify; }
+    h1,h2,h3 { color: #0f3978; }
+    h1 { font-size: 28px; }
+    h2 { font-size: 22px; margin-top: 34px; }
+    h3 { font-size: 18px; margin-top: 22px; }
+    .cover { text-align: center; margin: 60px 0 90px; }
+    .brand { font-family: Georgia, "Times New Roman", serif; font-size: 62px; color: #111827; }
+    .subtitle { color: #6b7280; font-size: 18px; }
+    .note { background: #eef4ff; border-left: 4px solid #0f3978; padding: 14px 18px; margin: 18px 0; }
+    .code { background: #f4f7fb; border: 1px solid #d8dfec; padding: 14px; font-family: Consolas, monospace; white-space: pre-wrap; }
+    figure { margin: 26px 0; text-align: center; }
+    img { max-width: 100%; border: 1px solid #d8dfec; }
+    figcaption { font-size: 14px; color: #6b7280; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <div class="cover">
+    <div class="brand">BOF</div>
+    <h1>Manual de Instalación del Sistema</h1>
+    <p class="subtitle">Documento académico para entrega universitaria</p>
+    <p><strong>Autor:</strong> Breyner Ortiz Fajardo</p>
+    <p><strong>Programa:</strong> BOF</p>
+    <p><strong>Fecha:</strong> 5 de abril de 2026</p>
+  </div>
+
+  <h2>Objetivo general</h2>
+  <p>Documentar el procedimiento de instalación local del sistema BOF, describiendo de manera clara la preparación del entorno, la configuración de variables, el despliegue de servicios y la validación funcional del prototipo en un computador personal.</p>
+
+  <h2>Objetivos específicos</h2>
+  <p>1. Identificar los requisitos técnicos necesarios para la ejecución local del sistema.</p>
+  <p>2. Explicar la configuración de archivos y variables de entorno requeridas por el proyecto.</p>
+  <p>3. Describir paso a paso el proceso de despliegue del frontend, el backend y la base de datos.</p>
+  <p>4. Establecer criterios básicos de validación para comprobar la correcta instalación del prototipo.</p>
+
+  <h2>1. Introducción</h2>
+  <p>BOF es una solución web orientada a la gestión y firma digital de documentos en formato PDF. Su arquitectura se fundamenta en un esquema cliente-servidor, en el cual el frontend fue adaptado a la identidad institucional BOF, mientras que el backend mantiene una estructura técnica basada en Node.js y Parse Server. La persistencia de la información se realiza en MongoDB y el despliegue local se coordina mediante Docker Compose.</p>
+  <p>El presente manual expone de manera detallada el procedimiento de <strong>instalación local del sistema en un computador personal</strong>, con el propósito de disponer de un entorno funcional para pruebas, demostraciones académicas y validación operativa del prototipo.</p>
+
+  <figure>
+    <img src="imagenes/figura_arquitectura.svg" alt="Arquitectura BOF">
+    <figcaption>Figura 1. Arquitectura general del sistema BOF.</figcaption>
+  </figure>
+
+  <h2>2. Requisitos previos</h2>
+  <p>Para instalar y ejecutar el sistema se recomienda disponer de Windows 10 o superior, Docker Desktop operativo, Node.js en versión 18, 20 o 22, PowerShell y privilegios suficientes para iniciar contenedores y ejecutar procesos locales.</p>
+
+  <h2>3. Estructura del proyecto</h2>
+  <p>La raíz funcional del sistema corresponde a la carpeta <strong>OpenSign\OpenSign</strong> dentro del equipo local. Dentro de ella se destacan la carpeta <strong>apps\BOF</strong>, que contiene el frontend, y la carpeta <strong>apps\BOF.server</strong>, que contiene el backend. El archivo <strong>docker-compose.yml</strong> orquesta los servicios necesarios.</p>
+
+  <h2>4. Variables de entorno</h2>
+  <p>La configuración principal se realiza mediante el archivo <strong>.env.prod</strong>. Las variables más relevantes son:</p>
+  <div class="code">PUBLIC_URL=https://localhost:3001
+REACT_APP_APPID=opensign
+MONGODB_URI=mongodb://mongo-container:27017/OpenSignDB
+PARSE_MOUNT=/app
+SERVER_URL=http://127.0.0.1:8080/app
+USE_LOCAL=true
+SMTP_ENABLE=true
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=465
+SMTP_USERNAME=&lt;correo&gt;
+SMTP_USER_EMAIL=&lt;correo&gt;
+SMTP_PASS=&lt;clave de aplicación&gt;</div>
+
+  <div class="note">Nota técnica: aunque el proyecto fue adaptado visualmente a BOF, algunos identificadores internos como <strong>opensign</strong> y <strong>OpenSignDB</strong> se conservan por compatibilidad técnica.</div>
+
+  <h2>5. Instalación paso a paso</h2>
+  <h3>5.1. Ubicar el proyecto</h3>
+  <div class="code">cd C:\Users\breyn\Downloads\OpenSign\OpenSign</div>
+
+  <h3>5.2. Levantar servicios del backend</h3>
+  <div class="code">docker compose up -d</div>
+  <p>Este comando inicia el servidor BOF.server, la base de datos MongoDB, el cliente en contenedor y Caddy.</p>
+
+  <h3>5.3. Ejecutar el frontend en desarrollo</h3>
+  <div class="code">cd C:\Users\breyn\Downloads\OpenSign\OpenSign\apps\BOF
+npm.cmd run dev</div>
+  <p>Este paso levanta la interfaz BOF en modo desarrollo para pruebas y ajustes visuales.</p>
+
+  <h3>5.4. Utilizar el script auxiliar</h3>
+  <div class="code">cd C:\Users\breyn\Downloads\OpenSign\OpenSign
+.\start-bof.ps1</div>
+  <p>El script automatiza la apertura de Docker Desktop y la ejecución del frontend cuando el equipo ha sido reiniciado.</p>
+
+  <figure>
+    <img src="imagenes/figura_instalacion.svg" alt="Proceso de instalación">
+    <figcaption>Figura 2. Secuencia recomendada de instalación y puesta en marcha.</figcaption>
+  </figure>
+
+  <h2>6. Validación del sistema</h2>
+  <p>Una vez completados los pasos anteriores, se debe comprobar el acceso al cliente web, la respuesta del backend y la posibilidad de cargar un PDF y solicitar firmas. En el entorno de desarrollo, la interfaz suele quedar disponible en <strong>http://localhost:5173</strong> y la API en <strong>http://127.0.0.1:8080/app</strong>.</p>
+
+  <h2>7. Configuración de correo</h2>
+  <p>Para que el sistema envíe notificaciones por Gmail es obligatorio configurar una cuenta válida y una contraseña de aplicación. Si estas credenciales no se definen, el sistema puede seguir usando enlaces compartidos manualmente, pero no completará el envío automático por correo.</p>
+
+  <h2>8. Problemas frecuentes</h2>
+  <p>Si el login deja de responder después de apagar el computador, se debe verificar si Docker Desktop se encuentra apagado. En ese caso, el backend y MongoDB no estarán activos y la autenticación no podrá validarse correctamente. La solución consiste en volver a iniciar Docker y repetir el arranque del proyecto.</p>
+
+  <h2>9. Conclusión</h2>
+  <p>La instalación local de BOF se apoya en una arquitectura moderna, modular y reproducible. Al seguir el procedimiento descrito en este documento, es posible disponer de un entorno funcional para demostraciones académicas, pruebas del flujo documental y validación integral del proceso de firma digital.</p>
+</body>
+</html>

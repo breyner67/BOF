@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Manual de Base de Datos BOF</title>
+  <style>
+    body { font-family: "Segoe UI", Arial, sans-serif; margin: 48px; color: #1f2937; line-height: 1.6; text-align: justify; }
+    h1,h2,h3 { color: #0f3978; }
+    h1 { font-size: 28px; }
+    h2 { font-size: 22px; margin-top: 34px; }
+    h3 { font-size: 18px; margin-top: 22px; }
+    .cover { text-align: center; margin: 60px 0 90px; }
+    .brand { font-family: Georgia, "Times New Roman", serif; font-size: 62px; color: #111827; }
+    .subtitle { color: #6b7280; font-size: 18px; }
+    .note { background: #eef4ff; border-left: 4px solid #0f3978; padding: 14px 18px; margin: 18px 0; }
+    figure { margin: 26px 0; text-align: center; }
+    img { max-width: 100%; border: 1px solid #d8dfec; }
+    figcaption { font-size: 14px; color: #6b7280; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <div class="cover">
+    <div class="brand">BOF</div>
+    <h1>Manual de Base de Datos</h1>
+    <p class="subtitle">Documento técnico para entrega universitaria</p>
+    <p><strong>Autor:</strong> Breyner Ortiz Fajardo</p>
+    <p><strong>Programa:</strong> BOF</p>
+    <p><strong>Fecha:</strong> 5 de abril de 2026</p>
+  </div>
+
+  <h2>Objetivo general</h2>
+  <p>Describir la estructura de datos del sistema BOF, explicando la organización de sus colecciones principales, las relaciones entre entidades y la forma en que la persistencia apoya el flujo de firma digital.</p>
+
+  <h2>Objetivos específicos</h2>
+  <p>1. Identificar las colecciones principales utilizadas por el sistema en MongoDB y Parse Server.</p>
+  <p>2. Explicar las relaciones lógicas entre usuarios, tenants, contactos, documentos y plantillas.</p>
+  <p>3. Describir el papel de Parse Server como capa de acceso y control sobre la base de datos.</p>
+  <p>4. Presentar consideraciones básicas de seguridad, mantenimiento y respaldo de la información.</p>
+
+  <h2>1. Introducción</h2>
+  <p>La solución BOF utiliza MongoDB como motor de persistencia. No obstante, el acceso a la base de datos no se realiza de manera directa desde la interfaz web, sino por medio de Parse Server, el cual actúa como capa intermedia entre el frontend y las colecciones almacenadas en el contenedor de base de datos.</p>
+
+  <figure>
+    <img src="imagenes/figura_bd.svg" alt="Modelo lógico de la base de datos">
+    <figcaption>Figura 1. Modelo lógico principal de la base de datos de BOF.</figcaption>
+  </figure>
+
+  <h2>2. Nombre de la base</h2>
+  <p>En la configuración actual, la variable <strong>MONGODB_URI</strong> apunta a <strong>mongodb://mongo-container:27017/OpenSignDB</strong>. Aunque el proyecto fue adaptado visualmente a BOF, la base conserva el nombre OpenSignDB por razones de compatibilidad técnica con el núcleo original del sistema.</p>
+
+  <div class="note">Nota técnica: renombrar la base o los identificadores internos sin una revisión completa del backend puede afectar el funcionamiento del sistema.</div>
+
+  <h2>3. Arquitectura de persistencia</h2>
+  <p>El archivo <strong>index.js</strong> de BOF.server inicia Parse Server, define la conexión a MongoDB y carga las funciones cloud. En consecuencia, la interfaz BOF no consulta la base de datos directamente, sino que delega las operaciones al servidor y a las clases Parse.</p>
+
+  <h2>4. Colecciones principales</h2>
+  <h3>4.1. _User</h3>
+  <p>Corresponde a la colección nativa de Parse para el manejo de credenciales y autenticación. Incluye campos como usuario, correo y contraseña cifrada.</p>
+
+  <h3>4.2. contracts_Users</h3>
+  <p>Extiende funcionalmente al usuario. En ella se almacenan rol, nombre, correo, teléfono, empresa, cargo y la relación con el tenant correspondiente.</p>
+
+  <h3>4.3. partners_Tenant</h3>
+  <p>Representa la entidad organizacional. Registra nombre del tenant, correo institucional, estado activo y, en algunos casos, plantillas o configuraciones de comunicación.</p>
+
+  <h3>4.4. contracts_Document</h3>
+  <p>Es la colección central del flujo documental. Almacena nombre del documento, URL del archivo, URL firmada, placeholders, firmantes, usuario creador y parámetros del proceso de firma.</p>
+
+  <h3>4.5. contracts_Contactbook</h3>
+  <p>Gestiona contactos y firmantes potenciales. Guarda nombre, correo, teléfono, empresa, cargo, tenant y el enlace al usuario técnico asociado.</p>
+
+  <h3>4.6. contracts_Template</h3>
+  <p>Almacena documentos base reutilizables, junto con sus placeholders y metadatos, para agilizar la creación de nuevos procesos documentales.</p>
+
+  <h3>4.7. contracts_Organizations y contracts_Teams</h3>
+  <p>Complementan la gestión organizacional y permiten estructurar grupos de usuarios dentro del tenant.</p>
+
+  <h2>5. Relaciones principales</h2>
+  <p>El modelo lógico se resume de la siguiente manera: un registro de <strong>_User</strong> se complementa con <strong>contracts_Users</strong>; cada <strong>contracts_Users</strong> se asocia a un <strong>partners_Tenant</strong>; los documentos de <strong>contracts_Document</strong> apuntan al usuario creador y a múltiples firmantes; y estos firmantes suelen estar registrados en <strong>contracts_Contactbook</strong>.</p>
+
+  <h2>6. Seguridad y control</h2>
+  <p>La seguridad se refuerza mediante ACL y uso de <strong>sessionToken</strong>. En operaciones administrativas el sistema recurre a <strong>useMasterKey</strong>, lo cual permite ejecutar tareas de mantenimiento y creación controlada sin exponer privilegios al frontend.</p>
+
+  <h2>7. Rendimiento e índices</h2>
+  <p>El proyecto incorpora procesos de migración y creación de índices en la carpeta <strong>migrationdb</strong>. Este enfoque permite mejorar el rendimiento en consultas documentales y de firmantes cuando el volumen de información crece.</p>
+
+  <h2>8. Respaldo y mantenimiento</h2>
+  <p>El respaldo debe realizarse a nivel de MongoDB o del contenedor correspondiente. Se recomienda conservar copias seguras de la configuración del sistema, del <strong>MASTER_KEY</strong>, de los certificados de firma y de las variables relacionadas con SMTP.</p>
+
+  <h2>9. Conclusión</h2>
+  <p>La base de datos de BOF responde a un modelo documental moderno, articulado mediante Parse Server. Esta estructura permite administrar usuarios, tenants, contactos, documentos y plantillas de forma integrada, soportando así el flujo completo de firma digital planteado en el proyecto.</p>
+</body>
+</html>

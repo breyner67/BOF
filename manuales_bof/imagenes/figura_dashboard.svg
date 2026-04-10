@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <rect width="1400" height="900" fill="#f3f5f8"/>
+  <rect x="0" y="0" width="1400" height="80" fill="#ffffff" stroke="#d8dfec" stroke-width="1"/>
+  <text x="40" y="52" font-family="Segoe UI, Arial" font-size="38" fill="#13233b">☰</text>
+  <text x="110" y="50" font-family="Georgia, serif" font-size="54" fill="#111827">BOF</text>
+  <text x="1160" y="52" font-family="Segoe UI, Arial" font-size="28" fill="#13233b">Administrador BOF</text>
+  <rect x="0" y="80" width="310" height="820" fill="#ffffff" stroke="#d8dfec" stroke-width="1"/>
+  <rect x="15" y="115" width="280" height="130" rx="24" fill="#ffffff" stroke="#d8dfec" stroke-width="2"/>
+  <circle cx="60" cy="180" r="42" fill="#dfe7f2"/>
+  <text x="105" y="170" font-family="Segoe UI, Arial" font-size="24" font-weight="700" fill="#13233b">BOF</text>
+  <text x="105" y="205" font-family="Segoe UI, Arial" font-size="20" fill="#5c6b82">BOF Local</text>
+  <rect x="10" y="280" width="285" height="70" rx="28" fill="#d8d8d8"/>
+  <text x="70" y="325" font-family="Segoe UI, Arial" font-size="24" fill="#13233b">Panel</text>
+  <text x="60" y="425" font-family="Segoe UI, Arial" font-size="24" fill="#13233b">Solicitar firmas</text>
+  <text x="60" y="520" font-family="Segoe UI, Arial" font-size="24" fill="#13233b">Plantillas</text>
+  <text x="60" y="615" font-family="Segoe UI, Arial" font-size="24" fill="#13233b">Documentos</text>
+  <text x="60" y="710" font-family="Segoe UI, Arial" font-size="24" fill="#13233b">Ajustes</text>
+  <rect x="340" y="100" width="500" height="110" rx="24" fill="#ffffff" stroke="#d8dfec" stroke-width="2"/>
+  <rect x="860" y="100" width="500" height="110" rx="24" fill="#ffffff" stroke="#d8dfec" stroke-width="2"/>
+  <text x="390" y="155" font-family="Segoe UI, Arial" font-size="30" fill="#13233b">Esperando firmas</text>
+  <text x="910" y="155" font-family="Segoe UI, Arial" font-size="30" fill="#13233b">Solicitar firmas</text>
+  <rect x="340" y="240" width="500" height="210" rx="24" fill="#0f3978"/>
+  <rect x="860" y="240" width="500" height="210" rx="24" fill="#34425d"/>
+  <text x="390" y="315" font-family="Segoe UI, Arial" font-size="24" font-weight="700" fill="#ffffff">En espera de ser firmados</text>
+  <text x="390" y="390" font-family="Segoe UI, Arial" font-size="60" fill="#ffffff">0</text>
+  <text x="910" y="315" font-family="Segoe UI, Arial" font-size="24" font-weight="700" fill="#ffffff">Solicitudes recientes</text>
+  <rect x="1110" y="285" width="210" height="42" rx="21" fill="#ffffff"/>
+  <text x="390" y="820" font-family="Segoe UI, Arial" font-size="20" fill="#6b7280">Figura 4. Tablero principal de BOF con navegación lateral simplificada y foco en la solicitud de firmas.</text>
+</svg>

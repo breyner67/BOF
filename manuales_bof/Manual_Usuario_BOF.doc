@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Manual de Usuario BOF</title>
+  <style>
+    body { font-family: "Segoe UI", Arial, sans-serif; margin: 48px; color: #1f2937; line-height: 1.6; text-align: justify; }
+    h1,h2,h3 { color: #0f3978; }
+    h1 { font-size: 28px; }
+    h2 { font-size: 22px; margin-top: 34px; }
+    h3 { font-size: 18px; margin-top: 22px; }
+    .cover { text-align: center; margin: 60px 0 90px; }
+    .brand { font-family: Georgia, "Times New Roman", serif; font-size: 62px; color: #111827; }
+    .subtitle { color: #6b7280; font-size: 18px; }
+    figure { margin: 26px 0; text-align: center; }
+    img { max-width: 100%; border: 1px solid #d8dfec; }
+    figcaption { font-size: 14px; color: #6b7280; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <div class="cover">
+    <div class="brand">BOF</div>
+    <h1>Manual de Usuario del Prototipo</h1>
+    <p class="subtitle">Documento académico para entrega universitaria</p>
+    <p><strong>Autor:</strong> Breyner Ortiz Fajardo</p>
+    <p><strong>Programa:</strong> BOF</p>
+    <p><strong>Fecha:</strong> 5 de abril de 2026</p>
+  </div>
+
+  <h2>Objetivo general</h2>
+  <p>Explicar el funcionamiento del prototipo BOF desde la perspectiva del rol Administrador, describiendo las acciones principales que puede realizar dentro del sistema para gestionar documentos y procesos de firma digital.</p>
+
+  <h2>Objetivos específicos</h2>
+  <p>1. Describir el proceso de acceso al sistema y la navegación por el panel principal.</p>
+  <p>2. Presentar el flujo de carga de documentos PDF, registro de firmantes y preparación del proceso de firma.</p>
+  <p>3. Mostrar el uso de widgets como firma, sello, iniciales, nombre y fecha dentro del editor documental.</p>
+  <p>4. Explicar las funciones de consulta, seguimiento y validación del documento firmado.</p>
+
+  <h2>1. Introducción</h2>
+  <p>BOF es un prototipo web orientado a la gestión y firma digital de documentos en formato PDF. La interfaz fue simplificada con el fin de mantener visibles únicamente los módulos esenciales del flujo funcional: autenticación, panel principal, solicitud de firmas, plantillas, documentos y ajustes.</p>
+  <p>Para esta versión académica del sistema se definió un único rol operativo: <strong>Administrador</strong>. Esta decisión permitió concentrar el prototipo en un solo perfil con acceso integral a las funcionalidades visibles del sistema, evitando la complejidad asociada a la gestión de múltiples roles durante la demostración.</p>
+
+  <figure>
+    <img src="imagenes/figura_login.svg" alt="Pantalla de login BOF">
+    <figcaption>Figura 1. Pantalla de autenticación del prototipo BOF.</figcaption>
+  </figure>
+
+  <h2>2. Ingreso al sistema</h2>
+  <p>El usuario accede al sistema mediante correo y contraseña. Una vez validado, el sistema redirige al panel principal según el rol configurado. En entorno local, si el servidor no se encuentra disponible, el sistema puede mostrar un acceso de respaldo para no bloquear la prueba de la interfaz.</p>
+  <p>En la práctica, el rol que ingresa y administra el sistema es el Administrador BOF, quien concentra la operación del prototipo y puede supervisar el ciclo completo del documento, desde la carga hasta la consulta del resultado final.</p>
+
+  <h2>3. Panel principal</h2>
+  <p>Después del inicio de sesión, BOF presenta un tablero principal con navegación lateral simplificada. En esta personalización se conservan las opciones de Panel, Solicitar firmas, Plantillas, Documentos y Ajustes.</p>
+
+  <figure>
+    <img src="imagenes/figura_dashboard.svg" alt="Dashboard BOF">
+    <figcaption>Figura 2. Vista general del tablero principal del sistema.</figcaption>
+  </figure>
+
+  <p>Desde este panel el Administrador puede acceder directamente a la acción principal del sistema, que es solicitar firmas sobre un documento PDF, así como revisar procesos recientes y consultar el estado de la operación documental.</p>
+
+  <h2>4. Solicitud de firmas</h2>
+  <p>La función central del prototipo es la solicitud de firmas. El usuario selecciona un archivo PDF, registra los datos principales del documento y define los destinatarios responsables del proceso.</p>
+
+  <figure>
+    <img src="imagenes/figura_flujo_firma.svg" alt="Flujo de firma BOF">
+    <figcaption>Figura 3. Flujo principal de solicitud de firma y widgets habilitados.</figcaption>
+  </figure>
+
+  <h3>4.1. Carga del PDF</h3>
+  <p>El primer paso consiste en elegir un archivo PDF desde el equipo local. Posteriormente se diligencian campos como título del documento y nota descriptiva.</p>
+  <p>Esta fase permite al Administrador definir el documento base del proceso y preparar la información previa al envío. El sistema fue ajustado para priorizar la carga de PDFs y simplificar la pantalla inicial del flujo.</p>
+
+  <h3>4.2. Registro de firmantes</h3>
+  <p>Una vez cargado el documento, se registran uno o varios firmantes. El sistema asocia a cada firmante con un enlace de acceso para el proceso de firma.</p>
+  <p>El Administrador es quien controla la lista de destinatarios y el orden del proceso cuando se requiera firma secuencial. En esta versión del prototipo, el usuario principal sigue siendo el Administrador, quien orquesta toda la operación.</p>
+
+  <h3>4.3. Ubicación de widgets</h3>
+  <p>En la versión personalizada de BOF se dejaron visibles únicamente los widgets que resultan más importantes para la demostración académica: Firma, Sello, Iniciales, Nombre y Fecha. Estos elementos se ubican sobre el PDF según las necesidades del proceso.</p>
+
+  <figure>
+    <img src="imagenes/figura_pdf_editor.svg" alt="Editor PDF BOF">
+    <figcaption>Figura 4. Editor del PDF con los widgets visibles para el Administrador.</figcaption>
+  </figure>
+
+  <p>La preparación del documento se realiza dentro del editor visual. Allí el Administrador distribuye los campos sobre el PDF para indicar qué debe completar el firmante y en qué lugar exacto debe hacerlo.</p>
+
+  <h3>4.4. Uso del sello</h3>
+  <p>Además de la firma manuscrita o digital, el sistema permite ubicar el widget <strong>Sello</strong>. Esta opción es útil para procesos donde el documento debe llevar una validación visual o institucional adicional.</p>
+
+  <figure>
+    <img src="imagenes/figura_sello.svg" alt="Uso del sello en BOF">
+    <figcaption>Figura 5. Uso del widget Sello durante la preparación del documento.</figcaption>
+  </figure>
+
+  <h3>4.5. Envío del proceso</h3>
+  <p>Al finalizar la configuración, el sistema genera el proceso de firma. Si existen credenciales SMTP válidas, el enlace puede enviarse por correo. En caso contrario, el sistema permite compartir manualmente el enlace para continuar la prueba funcional.</p>
+  <p>De esta manera, el Administrador puede completar la fase operativa más importante del prototipo: preparar un documento, asignar a quién debe firmarlo y habilitar su circulación dentro del proceso.</p>
+
+  <h2>5. Documento firmado y resultado final</h2>
+  <p>Cuando el proceso se completa, el sistema informa que el documento ha sido firmado con éxito y permite ejecutar acciones posteriores como imprimir o descargar el archivo resultante.</p>
+
+  <figure>
+    <img src="imagenes/figura_documento_firmado.svg" alt="Documento firmado">
+    <figcaption>Figura 6. Pantalla final del flujo una vez el documento ha sido firmado.</figcaption>
+  </figure>
+
+  <p>Esta vista representa la culminación del proceso documental. Desde aquí el Administrador puede validar el resultado, obtener una copia del documento y continuar con la gestión del expediente digital.</p>
+
+  <h2>6. Gestión documental</h2>
+  <p>La sección Plantillas permite conservar documentos reutilizables con estructura predefinida, mientras que la sección Documentos facilita la consulta del estado de cada archivo y del proceso de firmado.</p>
+
+  <figure>
+    <img src="imagenes/figura_documentos.svg" alt="Sección Documentos">
+    <figcaption>Figura 7. Módulo Documentos para consulta, descarga y seguimiento.</figcaption>
+  </figure>
+
+  <p>En la vista de documentos el Administrador puede consultar títulos, notas, archivos, propietario y firmantes, además de realizar acciones visibles como descargar o revisar cada registro documental.</p>
+
+  <h2>7. Ajustes del sistema</h2>
+  <p>BOF conserva una sección de ajustes orientada a firma, preferencias y configuración básica. Durante la personalización del prototipo se eliminaron del menú visible algunas opciones no prioritarias, con el fin de mantener una experiencia más clara y académica.</p>
+
+  <figure>
+    <img src="imagenes/figura_ajustes.svg" alt="Ajustes del administrador">
+    <figcaption>Figura 8. Ajustes visibles y alcance funcional del rol Administrador.</figcaption>
+  </figure>
+
+  <p>Dentro de este módulo, el Administrador puede gestionar elementos como su firma, algunas preferencias operativas y la configuración general visible del prototipo. Al centralizarse el sistema en un solo rol, esta vista resume las capacidades disponibles para el usuario principal.</p>
+
+  <h2>8. Alcance del rol Administrador</h2>
+  <p>El Administrador constituye el usuario principal del prototipo y concentra las funcionalidades visibles del sistema. Entre sus capacidades se encuentran:</p>
+  <p>1. Ingresar al sistema y administrar la operación general.</p>
+  <p>2. Cargar documentos PDF para iniciar nuevos procesos.</p>
+  <p>3. Registrar firmantes y definir el flujo documental.</p>
+  <p>4. Ubicar widgets como firma, sello, nombre, iniciales y fecha.</p>
+  <p>5. Enviar el proceso de firma mediante enlace o correo.</p>
+  <p>6. Consultar el estado del documento y revisar los resultados finales.</p>
+  <p>7. Gestionar plantillas, documentos y configuraciones visibles del prototipo.</p>
+
+  <h2>9. Recomendaciones de uso</h2>
+  <p>Se recomienda mantener el backend activo antes de intentar autenticarse, trabajar con archivos PDF legibles y confirmar que los firmantes estén correctamente registrados. En demostraciones locales, conviene iniciar Docker Desktop antes de abrir el frontend para evitar interrupciones en el flujo.</p>
+  <p>También es recomendable mostrar el prototipo siguiendo el mismo orden del proceso real: ingreso, panel principal, solicitud de firma, editor del PDF, uso del sello, documento firmado y consulta documental. Esto permite evidenciar de manera clara todo lo que el Administrador puede hacer dentro del sistema.</p>
+
+  <h2>10. Conclusión</h2>
+  <p>El prototipo BOF permite evidenciar un flujo completo de firma digital: acceso al sistema, carga documental, asignación de firmantes, configuración de campos, uso de sello, consulta de resultados y seguimiento del documento. Su interfaz personalizada fue adaptada para un contexto académico y de presentación, y en esta versión concentra sus capacidades en un único rol de Administrador para simplificar la demostración funcional del proyecto.</p>
+</body>
+</html>

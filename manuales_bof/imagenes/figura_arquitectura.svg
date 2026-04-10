@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="860" viewBox="0 0 1400 860">
+  <rect width="1400" height="860" fill="#f5f7fb"/>
+  <text x="80" y="85" font-family="Georgia, serif" font-size="56" fill="#111827">BOF</text>
+  <text x="80" y="140" font-family="Segoe UI, Arial" font-size="28" fill="#0f3978">Arquitectura general del sistema</text>
+  <rect x="70" y="210" width="280" height="120" rx="24" fill="#ffffff" stroke="#d8dfec" stroke-width="2"/>
+  <rect x="420" y="210" width="360" height="120" rx="24" fill="#ffffff" stroke="#d8dfec" stroke-width="2"/>
+  <rect x="840" y="210" width="480" height="120" rx="24" fill="#ffffff" stroke="#d8dfec" stroke-width="2"/>
+  <text x="120" y="258" font-family="Segoe UI, Arial" font-size="24" fill="#0f3978">Usuario final</text>
+  <text x="455" y="258" font-family="Segoe UI, Arial" font-size="24" fill="#0f3978">BOF (Frontend React)</text>
+  <text x="905" y="258" font-family="Segoe UI, Arial" font-size="24" fill="#0f3978">BOF.server (Node.js + Parse Server)</text>
+  <text x="110" y="295" font-family="Segoe UI, Arial" font-size="18" fill="#5c6b82">Acceso por navegador</text>
+  <text x="465" y="295" font-family="Segoe UI, Arial" font-size="18" fill="#5c6b82">Panel, formularios y widgets</text>
+  <text x="905" y="295" font-family="Segoe UI, Arial" font-size="18" fill="#5c6b82">API, lógica documental, correo y firma</text>
+  <line x1="350" y1="270" x2="420" y2="270" stroke="#0f3978" stroke-width="4"/>
+  <polygon points="420,270 402,260 402,280" fill="#0f3978"/>
+  <line x1="780" y1="270" x2="840" y2="270" stroke="#0f3978" stroke-width="4"/>
+  <polygon points="840,270 822,260 822,280" fill="#0f3978"/>
+  <line x1="1080" y1="330" x2="1080" y2="390" stroke="#0f3978" stroke-width="4"/>
+  <polygon points="1080,390 1070,372 1090,372" fill="#0f3978"/>
+  <rect x="120" y="470" width="320" height="150" rx="24" fill="#ffffff" stroke="#d8dfec" stroke-width="2"/>
+  <rect x="540" y="470" width="320" height="150" rx="24" fill="#ffffff" stroke="#d8dfec" stroke-width="2"/>
+  <rect x="960" y="470" width="320" height="150" rx="24" fill="#ffffff" stroke="#d8dfec" stroke-width="2"/>
+  <text x="220" y="528" font-family="Segoe UI, Arial" font-size="24" fill="#0f3978">MongoDB</text>
+  <text x="615" y="528" font-family="Segoe UI, Arial" font-size="24" fill="#0f3978">Almacenamiento</text>
+  <text x="1045" y="528" font-family="Segoe UI, Arial" font-size="24" fill="#0f3978">SMTP / Gmail</text>
+  <text x="165" y="568" font-family="Segoe UI, Arial" font-size="18" fill="#5c6b82">Usuarios, documentos y relaciones</text>
+  <text x="587" y="568" font-family="Segoe UI, Arial" font-size="18" fill="#5c6b82">PDF y archivos de trabajo</text>
+  <text x="1002" y="568" font-family="Segoe UI, Arial" font-size="18" fill="#5c6b82">Envío de enlaces de firma</text>
+  <text x="80" y="760" font-family="Segoe UI, Arial" font-size="20" fill="#6b7280">Figura 1. Vista de alto nivel de la solución BOF con separación entre interfaz, servidor, datos y correo.</text>
+</svg>

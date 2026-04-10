@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <rect width="1400" height="900" fill="#f5f7fb"/>
+  <text x="80" y="90" font-family="Georgia, serif" font-size="56" fill="#111827">BOF</text>
+  <text x="80" y="145" font-family="Segoe UI, Arial" font-size="28" fill="#0f3978">Secuencia de instalación y puesta en marcha</text>
+  <g font-family="Segoe UI, Arial">
+    <rect x="70" y="220" width="380" height="150" rx="24" fill="#ffffff" stroke="#d8dfec" stroke-width="2"/>
+    <text x="100" y="270" font-size="22" fill="#0f3978">1. Preparar el entorno</text>
+    <text x="100" y="310" font-size="18" fill="#5c6b82">Instalar Docker Desktop, Node.js</text>
+    <text x="100" y="338" font-size="18" fill="#5c6b82">y verificar acceso a PowerShell.</text>
+    <rect x="510" y="220" width="380" height="150" rx="24" fill="#ffffff" stroke="#d8dfec" stroke-width="2"/>
+    <text x="540" y="270" font-size="22" fill="#0f3978">2. Revisar la raíz real</text>
+    <text x="540" y="310" font-size="18" fill="#5c6b82">Trabajar desde OpenSign\OpenSign</text>
+    <text x="540" y="338" font-size="18" fill="#5c6b82">donde existe docker-compose.yml.</text>
+    <rect x="950" y="220" width="380" height="150" rx="24" fill="#ffffff" stroke="#d8dfec" stroke-width="2"/>
+    <text x="980" y="270" font-size="22" fill="#0f3978">3. Configurar variables</text>
+    <text x="980" y="310" font-size="18" fill="#5c6b82">Ajustar .env.prod y credenciales</text>
+    <text x="980" y="338" font-size="18" fill="#5c6b82">de almacenamiento y correo.</text>
+    <rect x="70" y="460" width="380" height="150" rx="24" fill="#ffffff" stroke="#d8dfec" stroke-width="2"/>
+    <text x="100" y="510" font-size="22" fill="#0f3978">4. Levantar el backend</text>
+    <text x="100" y="548" font-size="18" fill="#5c6b82">docker compose up -d</text>
+    <rect x="510" y="460" width="380" height="150" rx="24" fill="#ffffff" stroke="#d8dfec" stroke-width="2"/>
+    <text x="540" y="510" font-size="22" fill="#0f3978">5. Iniciar el frontend</text>
+    <text x="540" y="548" font-size="18" fill="#5c6b82">cd apps\BOF</text>
+    <text x="540" y="578" font-size="18" fill="#5c6b82">npm.cmd run dev</text>
+    <rect x="950" y="460" width="380" height="150" rx="24" fill="#ffffff" stroke="#d8dfec" stroke-width="2"/>
+    <text x="980" y="510" font-size="22" fill="#0f3978">6. Validar el sistema</text>
+    <text x="980" y="548" font-size="18" fill="#5c6b82">Probar acceso web, login, PDF</text>
+    <text x="980" y="578" font-size="18" fill="#5c6b82">y solicitud de firmas.</text>
+  </g>
+  <line x1="450" y1="295" x2="510" y2="295" stroke="#0f3978" stroke-width="4"/>
+  <polygon points="510,295 492,285 492,305" fill="#0f3978"/>
+  <line x1="890" y1="295" x2="950" y2="295" stroke="#0f3978" stroke-width="4"/>
+  <polygon points="950,295 932,285 932,305" fill="#0f3978"/>
+  <line x1="1140" y1="370" x2="1140" y2="430" stroke="#0f3978" stroke-width="4"/>
+  <polygon points="1140,430 1130,412 1150,412" fill="#0f3978"/>
+  <line x1="950" y1="535" x2="890" y2="535" stroke="#0f3978" stroke-width="4"/>
+  <polygon points="890,535 908,525 908,545" fill="#0f3978"/>
+  <line x1="510" y1="535" x2="450" y2="535" stroke="#0f3978" stroke-width="4"/>
+  <polygon points="450,535 468,525 468,545" fill="#0f3978"/>
+  <text x="80" y="790" font-family="Segoe UI, Arial" font-size="20" fill="#6b7280">Figura 2. Secuencia académica recomendada para desplegar BOF en un entorno local.</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <rect width="1400" height="900" fill="#f6f8fb"/>
+  <text x="70" y="85" font-family="Georgia, serif" font-size="56" fill="#111827">BOF</text>
+  <text x="70" y="140" font-family="Segoe UI, Arial" font-size="28" fill="#0f3978">Uso del widget Sello</text>
+  <rect x="90" y="200" width="560" height="560" rx="26" fill="#ffffff" stroke="#d8dfec"/>
+  <text x="130" y="255" font-family="Segoe UI, Arial" font-size="28" fill="#13233b">Selección del sello</text>
+  <rect x="135" y="310" width="220" height="60" rx="18" fill="#ffffff" stroke="#113b7a" stroke-width="3"/>
+  <rect x="305" y="310" width="50" height="60" fill="#113b7a"/>
+  <text x="160" y="349" font-family="Segoe UI, Arial" font-size="24" fill="#13233b">Sello</text>
+  <text x="320" y="349" font-family="Segoe UI, Arial" font-size="22" fill="#ffffff">⌘</text>
+  <text x="135" y="420" font-family="Segoe UI, Arial" font-size="22" fill="#6b7280">El Administrador arrastra el widget</text>
+  <text x="135" y="452" font-family="Segoe UI, Arial" font-size="22" fill="#6b7280">y lo ubica sobre la zona del documento</text>
+  <text x="135" y="484" font-family="Segoe UI, Arial" font-size="22" fill="#6b7280">donde se requiere la validación.</text>
+  <rect x="770" y="200" width="540" height="560" rx="26" fill="#ffffff" stroke="#d8dfec"/>
+  <text x="810" y="255" font-family="Segoe UI, Arial" font-size="28" fill="#13233b">Resultado dentro del PDF</text>
+  <rect x="860" y="320" width="360" height="250" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="980" y="410" width="135" height="54" rx="10" fill="#e6f2ff" stroke="#0f3978" stroke-width="3"/>
+  <text x="1019" y="444" font-family="Segoe UI, Arial" font-size="22" fill="#0f3978">SELLO</text>
+  <text x="770" y="845" font-family="Segoe UI, Arial" font-size="20" fill="#6b7280">Figura 6. Colocación del sello como parte de la preparación del documento.</text>
+</svg>

@@ -22,6 +22,6 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-apps/OpenSign/public/mfbuild/*
+apps/BOF/public/mfbuild/*
 microfrontends/SignDocuments/build/*
-apps/OpenSignServer/files/files/*
+apps/BOF.server/files/files/*

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <rect width="1400" height="900" fill="#f3f5f8"/>
+  <rect x="0" y="0" width="1400" height="80" fill="#ffffff" stroke="#d8dfec"/>
+  <text x="32" y="50" font-family="Georgia, serif" font-size="48" fill="#111827">BOF</text>
+  <rect x="0" y="80" width="300" height="820" fill="#ffffff" stroke="#d8dfec"/>
+  <rect x="12" y="500" width="276" height="72" rx="28" fill="#d8d8d8"/>
+  <text x="60" y="545" font-family="Segoe UI, Arial" font-size="24" fill="#13233b">Documentos</text>
+  <rect x="330" y="110" width="1020" height="720" rx="22" fill="#ffffff" stroke="#d8dfec"/>
+  <text x="375" y="165" font-family="Segoe UI, Arial" font-size="34" fill="#13233b">Gestión documental</text>
+  <line x1="370" y1="210" x2="1320" y2="210" stroke="#d8dfec" stroke-width="2"/>
+  <g font-family="Segoe UI, Arial" font-size="22" fill="#13233b">
+    <text x="390" y="255">Título</text>
+    <text x="635" y="255">Nota</text>
+    <text x="820" y="255">Archivo</text>
+    <text x="980" y="255">Propietario</text>
+    <text x="1160" y="255">Firmantes</text>
+  </g>
+  <line x1="370" y1="285" x2="1320" y2="285" stroke="#d8dfec" stroke-width="2"/>
+  <g font-family="Segoe UI, Arial">
+    <text x="390" y="335" font-size="24" fill="#13233b">Contrato comercial</text>
+    <text x="390" y="365" font-size="18" fill="#6b7280">Expira 10-Apr-2026</text>
+    <text x="635" y="335" font-size="20" fill="#13233b">Documento enviado...</text>
+    <text x="820" y="335" font-size="20" fill="#0f3978">Descargar</text>
+    <text x="980" y="335" font-size="20" fill="#13233b">BOF</text>
+    <text x="1095" y="335" font-size="20" fill="#13233b">admin@bof.test</text>
+    <circle cx="1210" cy="330" r="24" fill="#0f3978"/><text x="1202" y="338" font-size="18" fill="#fff">👁</text>
+    <circle cx="1270" cy="330" r="24" fill="#334155"/><text x="1262" y="338" font-size="18" fill="#fff">🗑</text>
+  </g>
+  <line x1="370" y1="390" x2="1320" y2="390" stroke="#d8dfec" stroke-width="2"/>
+  <g font-family="Segoe UI, Arial">
+    <text x="390" y="440" font-size="24" fill="#13233b">Análisis preliminar</text>
+    <text x="390" y="470" font-size="18" fill="#6b7280">Expira 12-Apr-2026</text>
+    <text x="635" y="440" font-size="20" fill="#13233b">Revisión y firma</text>
+    <text x="820" y="440" font-size="20" fill="#0f3978">Descargar</text>
+    <text x="980" y="440" font-size="20" fill="#13233b">BOF</text>
+    <text x="1095" y="440" font-size="20" fill="#13233b">admin@bof.test</text>
+  </g>
+  <text x="340" y="865" font-family="Segoe UI, Arial" font-size="20" fill="#6b7280">Figura 8. Vista de la sección Documentos para consulta, descarga y seguimiento del proceso.</text>
+</svg>

@@ -1,0 +1,145 @@
+import { useState, useEffect, Suspense } from "react";
+import { lazyWithRetry } from "../../utils";
+import { useTranslation } from "react-i18next";
+const DashboardButton = lazyWithRetry(() => import("./DashboardButton"));
+const DashboardCard = lazyWithRetry(() => import("./DashboardCard"));
+const DashboardReport = lazyWithRetry(() => import("./DashboardReport"));
+const buttonList = [
+  {
+    label: "Out for signatures",
+    redirectId: "1MwEuxLEkF",
+    redirectType: "Report",
+    icon: "fa-light fa-sign-out-alt"
+  },
+  {
+    label: "Request signatures",
+    redirectId: "8mZzFxbG1z",
+    redirectType: "Form",
+    icon: "fa-light fa-paper-plane"
+  }
+];
+const GetDashboard = (props) => {
+  const { t } = useTranslation();
+
+  const Button = ({ label, redirectId, redirectType, icon }) => (
+    <DashboardButton
+      Icon={icon}
+      Label={label}
+      Data={{ Redirect_type: redirectType, Redirect_id: redirectId }}
+    />
+  );
+  const renderSwitchWithTour = (col) => {
+    switch (col.widget.type) {
+      case "Card":
+        return (
+          <div
+            className={`${
+              col?.widget?.bgColor ? col.widget.bgColor : "bg-[#2ed8b6]"
+            } op-card w-full min-h-[176px] h-full px-4 pt-5 shadow-md`}
+            data-tut={col.widget.data.tourSection}
+          >
+            <Suspense
+              fallback={
+                <div className="h-[150px] w-full flex justify-center items-center">
+                  {t("loading")}
+                </div>
+              }
+            >
+              <DashboardCard
+                Icon={col.widget.icon}
+                Label={col.widget.label}
+                Format={col.widget.format && col.widget.format}
+                Data={col.widget.data}
+                FilterData={col.widget.filter}
+              />
+            </Suspense>
+          </div>
+        );
+      case "report": {
+        return (
+          <div className="h-full" data-tut={col.widget.data.tourSection}>
+            <Suspense fallback={<div>please wait</div>}>
+              <div className="h-full">
+                <DashboardReport
+                  Record={col.widget}
+                />
+              </div>
+            </Suspense>
+          </div>
+        );
+      }
+      default:
+        return <></>;
+    }
+  };
+  const renderSwitch = (col) => {
+    switch (col.widget.type) {
+      case "Card":
+        return (
+          <div
+            className={`${
+              col?.widget?.bgColor ? col.widget.bgColor : "bg-[#2ed8b6]"
+            } op-card w-full min-h-[176px] h-full px-4 pt-5 shadow-md`}
+          >
+            <Suspense fallback={<div>please wait</div>}>
+              <DashboardCard
+                Icon={col.widget.icon}
+                Label={col.widget.label}
+                Format={col.widget.format && col.widget.format}
+                Data={col.widget.data}
+                FilterData={col.widget.filter}
+              />
+            </Suspense>
+          </div>
+        );
+      case "report": {
+        return (
+          <Suspense fallback={<div>please wait</div>}>
+            <div className="h-full">
+              <DashboardReport
+                Record={col.widget}
+              />
+            </div>
+          </Suspense>
+        );
+      }
+      default:
+        return <></>;
+    }
+  };
+  return (
+    <div>
+      <div className="mb-3">
+        <div
+          data-tut={"tourbutton"}
+          className="grid grid-cols-1 md:grid-cols-2 gap-4"
+        >
+          {buttonList.map((btn) => (
+            <Button
+              key={btn.label}
+              label={btn.label}
+              redirectType={btn.redirectType}
+              redirectId={btn.redirectId}
+              icon={btn.icon}
+            />
+          ))}
+        </div>
+      </div>
+      <div className="grid grid-cols-12 w-full gap-4 auto-rows-fr">
+        {props?.dashboard?.columns?.map((col, i) =>
+          col.widget.data && col.widget.data.tourSection ? (
+            <div key={i} className={`${col?.colsize} h-full`}>
+              {renderSwitchWithTour(col)}
+            </div>
+          ) : (
+            <div key={i} className={`${col?.colsize} h-full`}>
+              {renderSwitch(col)}
+            </div>
+          )
+        )}
+      </div>
+    </div>
+  );
+};
+
+export default GetDashboard;

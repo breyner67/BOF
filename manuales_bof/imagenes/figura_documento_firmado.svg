@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <rect width="1400" height="900" fill="#eef2f7"/>
+  <rect x="250" y="120" width="900" height="600" rx="28" fill="#ffffff" stroke="#d8dfec"/>
+  <text x="320" y="215" font-family="Segoe UI, Arial" font-size="52" font-weight="700" fill="#13233b">¡El documento ha sido firmado con éxito!</text>
+  <text x="320" y="280" font-family="Segoe UI, Arial" font-size="28" fill="#4b5563">Todos los participantes han completado el proceso de firma.</text>
+  <rect x="360" y="390" width="200" height="80" rx="36" fill="#dbe7f5" stroke="#a7b8cf"/>
+  <rect x="610" y="390" width="220" height="80" rx="36" fill="#0f3978"/>
+  <rect x="880" y="390" width="220" height="80" rx="36" fill="#113b7a"/>
+  <text x="415" y="440" font-family="Segoe UI, Arial" font-size="28" fill="#13233b">Imprimir</text>
+  <text x="672" y="440" font-family="Segoe UI, Arial" font-size="28" fill="#ffffff">Descargar</text>
+  <text x="948" y="440" font-family="Segoe UI, Arial" font-size="28" fill="#ffffff">Compartir</text>
+  <text x="360" y="560" font-family="Segoe UI, Arial" font-size="28" fill="#10b981">✓ Documento validado correctamente</text>
+  <text x="260" y="820" font-family="Segoe UI, Arial" font-size="20" fill="#6b7280">Figura 7. Pantalla final del flujo cuando el documento ya ha sido firmado exitosamente.</text>
+</svg>
